@@ -15,6 +15,7 @@
 
 	aliases {
 		serial0 = &pm_uart;
+		serial1 = &fuart;
 		ethernet0 = &emac;
 	};
 
@@ -114,7 +115,10 @@
 	ddr-supply = <&vcc_dram>;
 };
 
-/* The radio module: 460800 baud with RTS/CTS. The UART DMA (urdma) loses transmit data, so it is not used. */
+/*
+ * The radio module: 576000 baud 8N1 with RTS/CTS. The UART DMA (urdma) loses transmit data,
+ * so it is not used.
+ */
 &fuart {
 	pinctrl-names = "default";
 	pinctrl-0 = <&fuart_mode1_pins>;
