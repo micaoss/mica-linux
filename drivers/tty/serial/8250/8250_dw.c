@@ -776,7 +776,7 @@ static const struct dw8250_platform_data dw8250_skip_set_rate_data = {
 
 static const struct dw8250_platform_data dw8250_mstar_msc313_data = {
 	.usr_reg = MSC313_UART_USR,
-	.quirks = DW_UART_QUIRK_IS_MSTAR_MSC313,
+	.quirks = DW_UART_QUIRK_IS_MSTAR_MSC313 | DW_UART_QUIRK_SKIP_SET_RATE,
 };
 
 static const struct of_device_id dw8250_of_match[] = {
